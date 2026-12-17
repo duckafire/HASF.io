@@ -35,5 +35,7 @@ COPY --chmod=644 \
 RUN umask 0022 \
  && composer update --quiet
 
+RUN rm ../index.html
+
 ENTRYPOINT [ "httpd", "-D", "FOREGROUND", "-E", "/dev/stderr" ]
 
