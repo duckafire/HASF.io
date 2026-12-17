@@ -5,3 +5,7 @@
 	RewriteRule (.*) /server/public/$1 [QSA,L]
 </IfModule>
 
+<IfModule !rewrite_module>
+	ErrorDocument 404 /server/public/index.php
+</IfModule>
+
