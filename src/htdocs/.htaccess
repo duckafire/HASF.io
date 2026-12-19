@@ -1,6 +1,5 @@
-DirectoryIndex index.php
-Options -Indexes
-
+DirectoryIndex  index.php
+Options         -Indexes
 ServerSignature off
 
 <IfModule rewrite_module>
