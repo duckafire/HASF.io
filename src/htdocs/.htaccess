@@ -2,6 +2,16 @@ DirectoryIndex  index.php
 Options         -Indexes
 ServerSignature off
 
+<FilesMatch "^\..*$">
+	<IfModule authz_core_module>
+		Require all denied
+	</IfModule>
+
+	<IfModule !authz_core_module>
+		Deny from all
+	</IfModule>
+</FilesMatch>
+
 <IfModule rewrite_module>
 	RewriteEngine On
 
