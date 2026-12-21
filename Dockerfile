@@ -12,12 +12,8 @@ WORKDIR /var/www/localhost/htdocs
 # HTTPD requires of execution permission to
 # use project's directories; and CI4 requires
 # writing permission to write temporary files.
-RUN for dir in $(find . \( -path './*/writable/*' -prune \) -o \( -type d -print \)); do \
-		chmod 755 "$dir"; \
-	done \
- && for dir in $(find . -path './*/writable/*' -type d); do \
-		chmod 777 "$dir"; \
-	done
+RUN find . \( -path './*/writable/*' -type d -exec chmod 777 \{\} \; \) -o \
+			\( -type d -exec chmod 755 \{\} \; \)
 
 RUN apk add --quiet composer php85-intl php85-dom php85-ctype \
                     php85-xml php85-xmlwriter php85-tokenizer
