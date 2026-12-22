@@ -1,7 +1,7 @@
 ##################################################################################
 # MIT License                                                                    #
 #                                                                                #
-# Copyright (c) 2026 Bruno C. S. Silva <duckafire@hasf.io>                       #
+# Copyright (c) 2026-present Bruno C. S. Silva <duckafire@hasf.io>               #
 #                                                                                #
 # Permission is hereby granted, free of charge, to any person obtaining a copy   #
 # of this software and associated documentation files (the "Software"), to deal  #
