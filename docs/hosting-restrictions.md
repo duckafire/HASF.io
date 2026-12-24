@@ -47,6 +47,8 @@ This file describes the restrictions imposed by the hosting service and plan use
 
     *   [PHP upload][] `20MB`.
 
+    *   Allowed HTTP methods: [GET and POST][].
+
 ## Environment
 
 *   No direct access to host environment — so, there is no possible to use command-line, system shell, environment variables, and similar things.
@@ -136,6 +138,9 @@ Happily, **most search engines support JavaScript execution and cookies storing*
 
 [php upload]: https://forum.infinityfree.com/t/file-size-and-upload-limits/49308#p-192753-php-upload-limit-20-mb-1
     "File size and upload limits (php upload)"
+
+[get and post]: https://forum.infinityfree.com/t/put-and-delete-methods/7533
+    "PUT and DELETE methods"
 
 [browser security system]: https://forum.infinityfree.com/t/browser-security-system-features-and-limitations/49353
     "Browser Security System - Features and Limitations"
