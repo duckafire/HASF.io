@@ -35,18 +35,19 @@ The *Root Htaccess* may be edited through of any text editor tool made available
     #       from redirection rules, before
     #       to deploy new application
     #       versions.
-    
-    Options -Indexes
-    
-    ServerSignature off
-    
-    Require all denied
-    
-	RewriteEngine On
 
-	RewriteCond %{REQUEST_URI} !^/1.2.1/
-	RewriteRule (.*) /1.2.1/$1 [QSA,L]
+    Options -Indexes
+
+    ServerSignature off
+
+    Require all denied
+
+    RewriteEngine On
+
+    RewriteCond %{REQUEST_URI} !^/1.2.1/
+    RewriteRule (.*) /1.2.1/$1 [QSA,L]
 
 
 [hosting restrictions]: ./hosting-restrictions.md
     "Doc.: Hosting Restrictions"
+
