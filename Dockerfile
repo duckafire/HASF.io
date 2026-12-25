@@ -57,7 +57,7 @@ COPY --chmod=444 ./src/htdocs/.htaccess ..
 COPY --chmod=444 ./src/htdocs/server/   .
 
 # IsDirectory(f) ? (IsInWritable(f) ? rwx : r-x) : continue;
-RUN find . -type d \( -path './*/writable/*' -exec chmod 777 \{\} \; -o -exec chmod 555 \{\} \; \)
+RUN find . -type d \( -path './writable/*' -exec chmod 777 \{\} \; -o -exec chmod 555 \{\} \; \)
 
 # CONFIGURE DOCKER IMAGE #
 
