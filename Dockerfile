@@ -53,8 +53,8 @@ RUN apk add --quiet apache2 php85-apache2
 
 COPY --chmod=444 ./config/httpd.conf    /etc/apache2/
 COPY --chmod=644 ./config/.env          .
-COPY --chmod=444 ./src/htdocs/.htaccess ..
-COPY --chmod=444 ./src/htdocs/server/   .
+COPY --chmod=444 ./src/server/.htaccess ..
+COPY --chmod=444 ./src/server/dev/      .
 
 # IsDirectory(f) ? (IsInWritable(f) ? rwx : r-x) : continue;
 RUN find . -type d \( -path './writable/*' -exec chmod 777 \{\} \; -o -exec chmod 555 \{\} \; \)
