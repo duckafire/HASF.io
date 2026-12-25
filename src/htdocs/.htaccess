@@ -2,14 +2,6 @@ DirectoryIndex  index.php
 Options         -Indexes
 ServerSignature off
 
-<IfModule authz_core_module>
-	Require all denied
-</IfModule>
-
-<IfModule !authz_core_module>
-	Deny from all
-</IfModule>
-
 <IfModule rewrite_module>
 	RewriteEngine On
 
@@ -18,6 +10,14 @@ ServerSignature off
 </IfModule>
 
 <IfModule !rewrite_module>
+	<IfModule authz_core_module>
+		Require all denied
+	</IfModule>
+
+	<IfModule !authz_core_module>
+		Deny from all
+	</IfModule>
+
 	ErrorDocument 404 /server/public/index.php
 </IfModule>
 
